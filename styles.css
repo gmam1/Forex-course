@@ -167,13 +167,3 @@ body {
 
 .brand p {
   font-size: 0.8rem;
-  color: var(--text-muted);
-  margin-top: 1px;
-}
-
-.icon-btn {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  border: 1px solid var(--card-border);
-  background: var(--card);
