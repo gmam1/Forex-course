@@ -107,13 +107,3 @@ body {
   display: flex;
 }
 
-/* Animations */
-.animate-in {
-  animation: slideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.delay-1 { animation-delay: 0.08s; }
-.delay-2 { animation-delay: 0.16s; }
-.delay-3 { animation-delay: 0.24s; }
-.delay-4 { animation-delay: 0.32s; }
-.delay-5 { animation-delay: 0.4s; }
